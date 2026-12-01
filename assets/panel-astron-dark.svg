@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="310" viewBox="0 0 390 310" fill="none" role="img" aria-label="Astron — AI After Effects Copilot (dark)">
+  <title>Astron — AI-Powered After Effects Plugin</title>
+  <defs>
+    <clipPath id="astClip"><rect x="1" y="1" width="388" height="308" rx="6"/></clipPath>
+    <style>
+      .disp { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .playhead { animation: scrub 4.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      @keyframes scrub { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(224px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#astClip)">
+    <rect width="390" height="310" fill="#10141B"/>
+    <text x="26" y="54" class="disp" font-size="28" font-weight="700" fill="#ECE8DF">Astron</text>
+    <text x="364" y="50" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#838C9B">ANTARIK-CO · CEP</text>
+    <text x="26" y="86" class="sans" font-size="13.5" fill="#B6B2A8">AI After Effects copilot executing 85</text>
+    <text x="26" y="105" class="sans" font-size="13.5" fill="#B6B2A8">ExtendScript commands across 12 modules.</text>
+
+    <!-- Keyframe Timeline Scrubber -->
+    <rect x="26" y="136" width="338" height="100" rx="4" fill="#161C26" stroke="#252E3D"/>
+    <text x="40" y="159" class="mono" font-size="9" font-weight="700" fill="#838C9B">SCALE</text>
+    <line x1="98" y1="155" x2="346" y2="155" stroke="#3B4659" stroke-width="1"/>
+    <polygon points="128,150 133,155 128,160 123,155" fill="#4FD1C5"/>
+    <polygon points="274,150 279,155 274,160 269,155" fill="#4FD1C5"/>
+
+    <text x="40" y="188" class="mono" font-size="9" font-weight="700" fill="#838C9B">CASCADE</text>
+    <line x1="98" y1="184" x2="346" y2="184" stroke="#3B4659" stroke-width="1"/>
+    <polygon points="168,179 173,184 168,189 163,184" fill="#E56B50"/>
+    <polygon points="312,179 317,184 312,189 307,184" fill="#E56B50"/>
+
+    <text x="40" y="217" class="mono" font-size="9" font-weight="700" fill="#838C9B">EASE</text>
+    <line x1="98" y1="213" x2="346" y2="213" stroke="#3B4659" stroke-width="1"/>
+    <polygon points="116,208 121,213 116,218 111,213" fill="#B6B2A8"/>
+    <polygon points="232,208 237,213 232,218 227,213" fill="#B6B2A8"/>
+
+    <g class="playhead">
+      <line x1="98" y1="141" x2="98" y2="231" stroke="#E56B50" stroke-width="1.6"/>
+      <polygon points="93,141 103,141 98,148" fill="#E56B50"/>
+    </g>
+
+    <text x="26" y="274" class="mono" font-size="11" font-weight="600" fill="#4FD1C5">React · TypeScript · Groq + Gemini</text>
+  </g>
+  <rect x="1" y="1" width="388" height="308" rx="6" stroke="#252E3D" stroke-width="1.2"/>
+</svg>

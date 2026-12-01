@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="270" viewBox="0 0 590 270" fill="none" role="img" aria-label="VoiceContract — Autonomous Legal Grid (light)">
+  <title>VoiceContract — Autonomous Legal Grid</title>
+  <defs>
+    <clipPath id="vcClip"><rect x="1" y="1" width="588" height="268" rx="6"/></clipPath>
+    <style>
+      .disp { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .wave { stroke-dasharray: 220; animation: wFlow 3.6s linear infinite; }
+      @keyframes wFlow { from { stroke-dashoffset: 220; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#vcClip)">
+    <rect width="590" height="270" fill="#F5F3EE"/>
+    <text x="28" y="36" class="mono" font-size="10" font-weight="700" letter-spacing="0.12em" fill="#C84B31">BUILDATHON  ·  AUTONOMOUS LEGAL GRID</text>
+    <text x="28" y="70" class="disp" font-size="28" font-weight="700" fill="#12161F">VoiceContract</text>
+    <text x="28" y="102" class="sans" font-size="13.5" fill="#384152">Intercepts live or recorded calls</text>
+    <text x="28" y="122" class="sans" font-size="13.5" fill="#384152">and mints cryptographically verified</text>
+    <text x="28" y="142" class="sans" font-size="13.5" fill="#384152">MSA, Invoice &amp; PO instruments.</text>
+
+    <line x1="28" y1="210" x2="328" y2="210" stroke="#D6D0C4" stroke-width="1"/>
+    <text x="28" y="234" class="mono" font-size="11" font-weight="600" fill="#626B7A">TypeScript · Python · PL/pgSQL</text>
+    <text x="28" y="252" class="mono" font-size="11" font-weight="700" fill="#C84B31">voicecontract.vercel.app</text>
+
+    <!-- Right Acoustic Speech -> Legal Trinity Pipeline (cleanly spaced labels!) -->
+    <rect x="348" y="26" width="218" height="218" rx="6" fill="#ECE8DF" stroke="#D6D0C4"/>
+
+    <text x="366" y="48" class="mono" font-size="9.5" font-weight="700" fill="#626B7A">AUDIO STREAM</text>
+    <path d="M 366 74 Q 378 54, 390 74 T 414 74 T 438 74 T 462 74 T 486 74 T 510 74 T 534 74" stroke="#B3AA99" stroke-width="2" fill="none"/>
+    <path d="M 366 74 Q 378 54, 390 74 T 414 74 T 438 74 T 462 74 T 486 74 T 510 74 T 534 74" stroke="#C84B31" stroke-width="2" fill="none" class="wave"/>
+
+    <line x1="457" y1="92" x2="457" y2="116" stroke="#626B7A" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+    <!-- Minted Legal Trinity Sheets (ample gap between title & badge) -->
+    <rect x="366" y="122" width="182" height="30" rx="3" fill="#FAF9F6" stroke="#B3AA99"/>
+    <text x="378" y="141" class="mono" font-size="10.5" font-weight="700" fill="#12161F">01 · MSA</text>
+    <text x="536" y="141" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#0D6E6E">SIGNED</text>
+
+    <rect x="366" y="160" width="182" height="30" rx="3" fill="#FAF9F6" stroke="#B3AA99"/>
+    <text x="378" y="179" class="mono" font-size="10.5" font-weight="700" fill="#12161F">02 · INVOICE</text>
+    <text x="536" y="179" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#0D6E6E">MINTED</text>
+
+    <rect x="366" y="198" width="182" height="30" rx="3" fill="#FAF9F6" stroke="#B3AA99"/>
+    <text x="378" y="217" class="mono" font-size="10.5" font-weight="700" fill="#12161F">03 · ORDER (PO)</text>
+    <text x="536" y="217" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#0D6E6E">VERIFIED</text>
+  </g>
+  <rect x="1" y="1" width="588" height="268" rx="6" stroke="#D6D0C4" stroke-width="1.2"/>
+</svg>

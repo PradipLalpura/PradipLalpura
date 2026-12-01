@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none" role="img" aria-label="Section rule (dark)">
+  <line x1="0" y1="12" x2="1200" y2="12" stroke="#252E3D" stroke-width="1"/>
+  <rect x="596" y="8" width="8" height="8" transform="rotate(45 600 12)" fill="#10141B" stroke="#E56B50" stroke-width="1.4"/>
+  <rect x="0" y="11" width="90" height="2" fill="#E56B50" opacity="0.85">
+    <animate attributeName="x" values="-90;1200" dur="6.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.85;0.85;0" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

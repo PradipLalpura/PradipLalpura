@@ -1,0 +1,31 @@
+{
+  "username": "PradipLalpura",
+  "public_repos": 12,
+  "followers": 3,
+  "stars": 1,
+  "primary_counts": [
+    ["Python", 3],
+    ["TypeScript", 3],
+    ["HTML", 2],
+    ["Dart", 1],
+    ["JavaScript", 1],
+    ["Jupyter Notebook", 1],
+    ["C", 1]
+  ],
+  "app_langs": [
+    ["JavaScript", 1271675],
+    ["TypeScript", 1005895],
+    ["Python", 891159],
+    ["Dart", 208008],
+    ["CSS", 140348],
+    ["Jupyter Notebook", 97476],
+    ["C", 48991],
+    ["Shell", 9275],
+    ["PLpgSQL", 3740],
+    ["Java", 2589],
+    ["Kotlin", 2482],
+    ["Dockerfile", 1417],
+    ["Batchfile", 1324],
+    ["Procfile", 61]
+  ]
+}

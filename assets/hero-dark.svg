@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-label="Pradip Lalpura — Founder and CTO of Antarik (dark)">
+  <title>Pradip Lalpura — Founder &amp; CTO, Antarik</title>
+  <defs>
+    <pattern id="draftGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" stroke="#1A212E" stroke-width="0.85"/>
+    </pattern>
+    <linearGradient id="scanGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E56B50" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E56B50" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E56B50" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="heroClip"><rect x="1" y="1" width="1198" height="398" rx="6"/></clipPath>
+    <path id="spinePath" d="M 952 346 L 952 72"/>
+    <style>
+      .disp { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .layer-4 { animation: float4 6.4s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
+      .layer-3 { animation: float3 6.4s cubic-bezier(0.37, 0, 0.63, 1) 0.45s infinite; }
+      .layer-2 { animation: float2 6.4s cubic-bezier(0.37, 0, 0.63, 1) 0.9s infinite; }
+      .layer-1 { animation: float1 6.4s cubic-bezier(0.37, 0, 0.63, 1) 1.35s infinite; }
+      @keyframes float4 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4.5px); } }
+      @keyframes float3 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
+      @keyframes float2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+      @keyframes float1 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1.5px); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="400" fill="#10141B"/>
+
+    <!-- Right Architectural Drafting Field -->
+    <rect x="692" y="0" width="508" height="400" fill="#161C26"/>
+    <rect x="692" y="0" width="508" height="400" fill="url(#draftGrid)"/>
+    <line x1="692" y1="0" x2="692" y2="400" stroke="#252E3D" stroke-width="1"/>
+
+    <!-- Subtle Vertical Sweep inside Drafting Field -->
+    <rect x="692" y="-90" width="508" height="90" fill="url(#scanGlow)">
+      <animate attributeName="y" values="-90;420;-90" dur="9s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top Architectural Registration Strip -->
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#252E3D" stroke-width="1"/>
+    <text x="52" y="27" class="mono" font-size="11" font-weight="600" letter-spacing="0.12em" fill="#838C9B">PRADIP LALPURA  ·  AHMEDABAD, IN</text>
+    <text x="662" y="27" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="0.12em" fill="#4FD1C5">ANTARIK-CO  ·  JPN STUDIO</text>
+    <text x="1164" y="27" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.1em" fill="#838C9B">SYSTEM TOPOLOGY</text>
+
+    <!-- Left Editorial Masthead -->
+    <text x="52" y="132" class="disp" font-size="56" font-weight="700" letter-spacing="-0.02em" fill="#ECE8DF">Pradip Lalpura</text>
+
+    <!-- Signal Vermilion Kinetic Rule -->
+    <line x1="52" y1="154" x2="642" y2="154" stroke="#252E3D" stroke-width="1"/>
+    <line x1="52" y1="154" x2="216" y2="154" stroke="#E56B50" stroke-width="2.5">
+      <animate attributeName="x2" values="120;270;120" dur="6.5s" calcMode="spline" keySplines="0.37 0 0.63 1;0.37 0 0.63 1" repeatCount="indefinite"/>
+    </line>
+
+    <text x="52" y="182" class="mono" font-size="12" font-weight="700" letter-spacing="0.1em" fill="#E56B50">STUDENT  ·  FOUNDER &amp; CTO OF ANTARIK</text>
+
+    <text x="52" y="220" class="sans" font-size="16" fill="#B6B2A8">Engineering autonomous multi-agent workflows, Cloudflare Edge</text>
+    <text x="52" y="244" class="sans" font-size="16" fill="#B6B2A8">revenue consoles, and zero-cloud on-device mobile systems.</text>
+
+    <!-- Bottom Precision Ledger Strip -->
+    <g transform="translate(52, 286)">
+      <line x1="0" y1="0" x2="598" y2="0" stroke="#3B4659" stroke-width="1"/>
+      <line x1="0" y1="78" x2="598" y2="78" stroke="#252E3D" stroke-width="1"/>
+      <line x1="198" y1="12" x2="198" y2="66" stroke="#252E3D" stroke-width="1"/>
+      <line x1="398" y1="12" x2="398" y2="66" stroke="#252E3D" stroke-width="1"/>
+
+      <!-- Gliding Vernier Marker -->
+      <rect x="0" y="-1" width="76" height="2.5" fill="#E56B50">
+        <animate attributeName="x" values="0;522;0" dur="10s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="0" y="26" class="mono" font-size="10" font-weight="700" letter-spacing="0.12em" fill="#838C9B">PRIMARY DOMAINS</text>
+      <text x="0" y="52" class="sans" font-size="15.5" font-weight="700" fill="#ECE8DF">MCP · Agents · Edge</text>
+
+      <text x="218" y="26" class="mono" font-size="10" font-weight="700" letter-spacing="0.12em" fill="#838C9B">ORGANIZATION</text>
+      <text x="218" y="52" class="sans" font-size="15.5" font-weight="700" fill="#4FD1C5">Antarik.co (13 Builds)</text>
+
+      <text x="418" y="26" class="mono" font-size="10" font-weight="700" letter-spacing="0.12em" fill="#838C9B">CORE LANGUAGES</text>
+      <text x="418" y="52" class="sans" font-size="15.5" font-weight="700" fill="#ECE8DF">TS · Python · Dart · C</text>
+    </g>
+
+    <!-- Right Quadrant: Kinetic 4-Layer Isometric Architecture Stack (864..1040 diamonds, generous padding!) -->
+    <g stroke="#838C9B" stroke-opacity="0.45" stroke-width="1">
+      <line x1="712" y1="68" x2="724" y2="68"/><line x1="718" y1="62" x2="718" y2="74"/>
+      <line x1="1166" y1="362" x2="1178" y2="362"/><line x1="1172" y1="356" x2="1172" y2="368"/>
+    </g>
+
+    <!-- Central Vertical Spine -->
+    <line x1="952" y1="70" x2="952" y2="352" stroke="#3B4659" stroke-width="1.2" stroke-dasharray="3 4"/>
+
+    <!-- Layer 1 (Bottom): Systems & Data -->
+    <g class="layer-1">
+      <polygon points="952,282 1038,312 952,342 866,312" fill="#1B222E" stroke="#3B4659" stroke-width="1.3"/>
+      <line x1="1038" y1="312" x2="1068" y2="312" stroke="#3B4659" stroke-width="1"/>
+      <circle cx="1038" cy="312" r="2.5" fill="#838C9B"/>
+      <text x="1076" y="306" class="mono" font-size="9.5" font-weight="700" fill="#838C9B">01 / SYSTEMS</text>
+      <text x="1076" y="322" class="sans" font-size="11.5" font-weight="600" fill="#B6B2A8">Python · C · SQL</text>
+    </g>
+
+    <!-- Layer 2: On-Device Mobile -->
+    <g class="layer-2">
+      <polygon points="952,224 1038,254 952,284 866,254" fill="#1B222E" stroke="#3B4659" stroke-width="1.3"/>
+      <line x1="836" y1="254" x2="866" y2="254" stroke="#3B4659" stroke-width="1"/>
+      <circle cx="866" cy="254" r="2.5" fill="#838C9B"/>
+      <text x="828" y="248" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#838C9B">02 / MOBILE</text>
+      <text x="828" y="264" text-anchor="end" class="sans" font-size="11.5" font-weight="600" fill="#B6B2A8">Flutter · Drift</text>
+    </g>
+
+    <!-- Layer 3: Edge & Web Consoles -->
+    <g class="layer-3">
+      <polygon points="952,166 1038,196 952,226 866,196" fill="#122929" stroke="#4FD1C5" stroke-width="1.4"/>
+      <line x1="1038" y1="196" x2="1068" y2="196" stroke="#4FD1C5" stroke-width="1"/>
+      <circle cx="1038" cy="196" r="2.5" fill="#4FD1C5"/>
+      <text x="1076" y="190" class="mono" font-size="9.5" font-weight="700" fill="#4FD1C5">03 / EDGE</text>
+      <text x="1076" y="206" class="sans" font-size="11.5" font-weight="600" fill="#ECE8DF">Workers · React</text>
+    </g>
+
+    <!-- Layer 4 (Top): Agentic AI Orchestration -->
+    <g class="layer-4">
+      <polygon points="952,106 1038,136 952,166 866,136" fill="#2C1D1A" stroke="#E56B50" stroke-width="1.6"/>
+      <line x1="836" y1="136" x2="866" y2="136" stroke="#E56B50" stroke-width="1"/>
+      <circle cx="866" cy="136" r="2.8" fill="#E56B50"/>
+      <text x="828" y="130" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#E56B50">04 / AGENTIC</text>
+      <text x="828" y="146" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="#ECE8DF">MCP · LangGraph</text>
+      <text x="952" y="140" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.12em" fill="#ECE8DF">ANTARIK</text>
+    </g>
+
+    <!-- Traveling Data Pulse + Halo up the Central Spine -->
+    <circle r="7" fill="#E56B50" fill-opacity="0.22">
+      <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#spinePath"/></animateMotion>
+    </circle>
+    <circle r="3.5" fill="#E56B50">
+      <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#spinePath"/></animateMotion>
+    </circle>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="398" rx="6" stroke="#252E3D" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="104" viewBox="0 0 1200 104" fill="none" role="img" aria-label="Footer colophon — Pradip Lalpura (light)">
+  <defs>
+    <clipPath id="footClip"><rect x="1" y="1" width="1198" height="102" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="104" fill="#ECE8DF"/>
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="#D6D0C4" stroke-width="1"/>
+    <rect x="0" y="0" width="140" height="2.5" fill="#C84B31">
+      <animate attributeName="x" values="-140;1200" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="600" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#12161F">Pradip Lalpura</text>
+    <text x="600" y="74" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.14em" fill="#626B7A">AHMEDABAD  ·  FOUNDER &amp; CTO, ANTARIK  ·  AUTONOMOUS &amp; LOCAL-FIRST SOFTWARE</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="102" rx="6" stroke="#D6D0C4" stroke-width="1.2"/>
+</svg>

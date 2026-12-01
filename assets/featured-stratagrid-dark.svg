@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" fill="none" role="img" aria-label="StrataGrid — Order-to-Cash Margin Console (dark)">
+  <title>StrataGrid — SolutionMesh OS</title>
+  <defs>
+    <clipPath id="strataClip"><rect x="1" y="1" width="1198" height="268" rx="6"/></clipPath>
+    <path id="strataPath" d="M 624 202 C 700 198, 760 190, 824 164 C 890 138, 970 96, 1144 82"/>
+    <style>
+      .disp { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .curve-anim { stroke-dasharray: 560; animation: drawCurve 6s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      @keyframes drawCurve {
+        0% { stroke-dashoffset: 560; }
+        45%, 85% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 560; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#strataClip)">
+    <rect width="1200" height="270" fill="#10141B"/>
+    <line x1="580" y1="0" x2="580" y2="270" stroke="#252E3D" stroke-width="1"/>
+
+    <!-- Left Editorial Summary (cleanly spaced title + subtitle) -->
+    <text x="40" y="38" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.12em" fill="#4FD1C5">CLOUDFLARE WORKERS  ·  FEATURED SYSTEM (I-HACK)</text>
+    <text x="40" y="76" class="disp" font-size="34" font-weight="700" fill="#ECE8DF">StrataGrid</text>
+    <text x="234" y="74" class="mono" font-size="13" font-weight="600" fill="#838C9B">·  SolutionMesh OS</text>
+
+    <text x="40" y="112" class="sans" font-size="14.5" fill="#B6B2A8">B2B revenue-expansion &amp; order-to-cash governance console.</text>
+    <text x="40" y="134" class="sans" font-size="14.5" fill="#B6B2A8">Stitches 12 raw ERP feeds into DPDP-masked entity graphs,</text>
+    <text x="40" y="156" class="sans" font-size="14.5" fill="#B6B2A8">enforces a hard 18.5% gross-margin gate, and runs a 48h SLA.</text>
+
+    <g transform="translate(40, 192)">
+      <line x1="0" y1="0" x2="500" y2="0" stroke="#252E3D" stroke-width="1"/>
+      <text x="0" y="24" class="mono" font-size="10" font-weight="700" fill="#838C9B">MARGIN SHIFT</text>
+      <text x="0" y="46" class="mono" font-size="15" font-weight="700" fill="#4FD1C5">16.2% → 33.5%</text>
+
+      <text x="172" y="24" class="mono" font-size="10" font-weight="700" fill="#838C9B">ARBITRATION</text>
+      <text x="172" y="46" class="mono" font-size="15" font-weight="700" fill="#ECE8DF">65 / 35 · 48h</text>
+
+      <text x="336" y="24" class="mono" font-size="10" font-weight="700" fill="#838C9B">STACK</text>
+      <text x="336" y="46" class="mono" font-size="14" font-weight="700" fill="#ECE8DF">React 19 · TS · Py</text>
+    </g>
+
+    <!-- Right Ledger Visualization: Margin Gate Crossing -->
+    <rect x="580" y="0" width="620" height="270" fill="#161C26"/>
+    <text x="616" y="36" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.1em" fill="#838C9B">COMPULSORY 18.5% MARGIN GATE SIMULATION</text>
+
+    <line x1="616" y1="74" x2="1156" y2="74" stroke="#252E3D" stroke-width="1"/>
+    <line x1="616" y1="120" x2="1156" y2="120" stroke="#252E3D" stroke-width="1"/>
+    <line x1="616" y1="214" x2="1156" y2="214" stroke="#3B4659" stroke-width="1"/>
+
+    <!-- 18.5% Threshold Line -->
+    <line x1="616" y1="164" x2="1156" y2="164" stroke="#E56B50" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <rect x="616" y="152" width="128" height="20" rx="3" fill="#2C1D1A" stroke="#E56B50" stroke-width="1"/>
+    <text x="680" y="166" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#E56B50">18.5% GM FLOOR</text>
+
+    <use href="#strataPath" stroke="#3B4659" stroke-width="2"/>
+    <use href="#strataPath" stroke="#4FD1C5" stroke-width="3" stroke-linecap="round" class="curve-anim"/>
+
+    <!-- Live Tracing Dot along Margin Trajectory -->
+    <circle r="4.5" fill="#E56B50">
+      <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#strataPath"/></animateMotion>
+    </circle>
+
+    <circle cx="662" cy="199" r="5" fill="#E56B50"/>
+    <text x="662" y="234" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#E56B50">6.3% BOX (BLOCKED)</text>
+
+    <circle cx="824" cy="164" r="5" fill="#10141B" stroke="#E56B50" stroke-width="2"/>
+    <text x="844" y="182" class="mono" font-size="9.5" font-weight="700" fill="#838C9B">ARR ATTACHED</text>
+
+    <circle cx="1144" cy="82" r="5.5" fill="#4FD1C5">
+      <animate attributeName="r" values="4.5;7.5;4.5" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1144" y="64" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#4FD1C5">33.5% BLENDED GM (CLEARED)</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="268" rx="6" stroke="#252E3D" stroke-width="1.2"/>
+</svg>

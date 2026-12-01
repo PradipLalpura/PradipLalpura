@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="310" viewBox="0 0 390 310" fill="none" role="img" aria-label="HEDRON — Sovereign Air-Gapped AI Workbench (dark)">
+  <title>HEDRON — Sovereign On-Premise Agentic AI Workbench</title>
+  <defs>
+    <clipPath id="hedClip"><rect x="1" y="1" width="388" height="308" rx="6"/></clipPath>
+    <style>
+      .disp { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .reticle { transform-box: fill-box; transform-origin: center; animation: rSpin 20s linear infinite; }
+      .reticle-rev { transform-box: fill-box; transform-origin: center; animation: rSpinRev 14s linear infinite; }
+      @keyframes rSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes rSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    </style>
+  </defs>
+  <g clip-path="url(#hedClip)">
+    <rect width="390" height="310" fill="#10141B"/>
+    <text x="26" y="54" class="disp" font-size="28" font-weight="700" fill="#ECE8DF">HEDRON</text>
+    <text x="364" y="50" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#4FD1C5">SIH 2026 · OFFLINE</text>
+    <text x="26" y="86" class="sans" font-size="13.5" fill="#B6B2A8">Sovereign on-premise agentic workbench;</text>
+    <text x="26" y="105" class="sans" font-size="13.5" fill="#B6B2A8">zero outbound packets, verifiable output.</text>
+
+    <!-- Sovereign Containment Vault -->
+    <rect x="26" y="136" width="338" height="100" rx="4" fill="#161C26" stroke="#252E3D"/>
+    <g>
+      <circle cx="90" cy="186" r="35" stroke="#4FD1C5" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="9 5" class="reticle"/>
+      <circle cx="90" cy="186" r="28" stroke="#E56B50" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 6" class="reticle-rev"/>
+      <polygon points="90,162 111,174 111,198 90,210 69,198 69,174" fill="#122929" stroke="#4FD1C5" stroke-width="1.5"/>
+      <text x="90" y="190" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#ECE8DF">0 NET</text>
+    </g>
+    <text x="146" y="172" class="mono" font-size="10.5" font-weight="700" fill="#ECE8DF">AIR-GAPPED RUNTIME</text>
+    <text x="146" y="191" class="mono" font-size="10.5" fill="#B6B2A8">Qwen · Ornith · GL-Kimi</text>
+    <text x="146" y="210" class="mono" font-size="10.5" font-weight="600" fill="#4FD1C5">Proof: .docx / .xlsx</text>
+
+    <text x="26" y="274" class="mono" font-size="11" font-weight="600" fill="#4FD1C5">Python · Local-First · Cable Unplugged</text>
+  </g>
+  <rect x="1" y="1" width="388" height="308" rx="6" stroke="#252E3D" stroke-width="1.2"/>
+</svg>
