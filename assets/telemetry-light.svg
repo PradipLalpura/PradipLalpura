@@ -24,10 +24,10 @@
     </rect>
 
     <text x="36" y="34" class="mono" font-size="11" font-weight="700" letter-spacing="0.1em" fill="#C84B31">REPOSITORY INDEX  ·  @PRADIPLALPURA</text>
-    <text x="556" y="34" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#12161F">12 PUBLIC REPOS  ·  1 STAR  ·  3 FOLLOWERS</text>
+    <text x="556" y="34" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#12161F">13 PUBLIC REPOS  ·  1 STAR  ·  3 FOLLOWERS</text>
 
     <text x="636" y="34" class="mono" font-size="11" font-weight="700" letter-spacing="0.1em" fill="#0D6E6E">APPLICATION CODEBASE</text>
-    <text x="1140" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#626B7A">3.68 MB (EXCL. STATIC HTML)</text>
+    <text x="1140" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#626B7A">3.74 MB (EXCL. STATIC HTML)</text>
 
     <text x="36" y="84" class="mono" font-size="10" font-weight="700" letter-spacing="0.1em" fill="#626B7A">PRIMARY LANGUAGE BY REPOSITORY</text>
     <text x="36" y="114" class="mono" font-size="11.5" font-weight="600" fill="#12161F">Python</text>
@@ -42,18 +42,18 @@
     <rect x="200" y="165" width="195" height="7" rx="2" fill="#DFDAD0"/>
     <rect x="200" y="165" width="130.0" height="7" rx="2" fill="#C84B31"/>
     <text x="536" y="174" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#626B7A">2 repos</text>
-    <text x="36" y="204" class="mono" font-size="11.5" font-weight="600" fill="#12161F">Dart</text>
+    <text x="36" y="204" class="mono" font-size="11.5" font-weight="600" fill="#12161F">Jupyter Notebook</text>
     <rect x="200" y="195" width="195" height="7" rx="2" fill="#DFDAD0"/>
-    <rect x="200" y="195" width="65.0" height="7" rx="2" fill="#00A39A"/>
+    <rect x="200" y="195" width="65.0" height="7" rx="2" fill="#D96B27"/>
     <text x="536" y="204" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#626B7A">1 repo</text>
-    <text x="36" y="234" class="mono" font-size="11.5" font-weight="600" fill="#12161F">JavaScript</text>
+    <text x="36" y="234" class="mono" font-size="11.5" font-weight="600" fill="#12161F">Dart</text>
     <rect x="200" y="225" width="195" height="7" rx="2" fill="#DFDAD0"/>
-    <rect x="200" y="225" width="65.0" height="7" rx="2" fill="#C99A2E"/>
+    <rect x="200" y="225" width="65.0" height="7" rx="2" fill="#00A39A"/>
     <text x="536" y="234" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#626B7A">1 repo</text>
 
     <text x="636" y="84" class="mono" font-size="10" font-weight="700" letter-spacing="0.1em" fill="#626B7A">SOURCE BYTES ACROSS REPOSITORIES</text>
     <g clip-path="url(#appBarClip)">
-      <rect x="636.00" y="102" width="173.95" height="10" fill="#C99A2E"/><rect x="809.95" y="102" width="137.60" height="10" fill="#3178C6"/><rect x="947.55" y="102" width="121.90" height="10" fill="#3572A5"/><rect x="1069.46" y="102" width="28.45" height="10" fill="#00A39A"/><rect x="1097.91" y="102" width="19.20" height="10" fill="#7B4EB2"/><rect x="1117.11" y="102" width="22.89" height="10" fill="#626B7A"/>
+      <rect x="636.00" y="102" width="171.48" height="10" fill="#C99A2E"/><rect x="807.48" y="102" width="135.64" height="10" fill="#3178C6"/><rect x="943.11" y="102" width="127.35" height="10" fill="#3572A5"/><rect x="1070.46" y="102" width="28.05" height="10" fill="#00A39A"/><rect x="1098.51" y="102" width="18.92" height="10" fill="#7B4EB2"/><rect x="1117.43" y="102" width="22.57" height="10" fill="#626B7A"/>
       <rect x="520" y="102" width="110" height="10" fill="url(#telSheen)">
         <animate attributeName="x" values="520;1160;520" dur="7s" repeatCount="indefinite"/>
       </rect>
@@ -61,15 +61,15 @@
     <circle cx="642" cy="144" r="4" fill="#C99A2E"/>
     <text x="656" y="148" class="mono" font-size="11.5" font-weight="600" fill="#12161F">JavaScript</text>
     <text x="970" y="148" text-anchor="end" class="mono" font-size="11" fill="#626B7A">1.27 MB</text>
-    <text x="1140" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#12161F">34.5%</text>
+    <text x="1140" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#12161F">34.0%</text>
     <circle cx="642" cy="170" r="4" fill="#3178C6"/>
     <text x="656" y="174" class="mono" font-size="11.5" font-weight="600" fill="#12161F">TypeScript</text>
     <text x="970" y="174" text-anchor="end" class="mono" font-size="11" fill="#626B7A">1.01 MB</text>
-    <text x="1140" y="174" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#12161F">27.3%</text>
+    <text x="1140" y="174" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#12161F">26.9%</text>
     <circle cx="642" cy="196" r="4" fill="#3572A5"/>
     <text x="656" y="200" class="mono" font-size="11.5" font-weight="600" fill="#12161F">Python</text>
-    <text x="970" y="200" text-anchor="end" class="mono" font-size="11" fill="#626B7A">891.2 KB</text>
-    <text x="1140" y="200" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#12161F">24.2%</text>
+    <text x="970" y="200" text-anchor="end" class="mono" font-size="11" fill="#626B7A">944.4 KB</text>
+    <text x="1140" y="200" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#12161F">25.3%</text>
     <circle cx="642" cy="222" r="4" fill="#00A39A"/>
     <text x="656" y="226" class="mono" font-size="11.5" font-weight="600" fill="#12161F">Dart</text>
     <text x="970" y="226" text-anchor="end" class="mono" font-size="11" fill="#626B7A">208.0 KB</text>
